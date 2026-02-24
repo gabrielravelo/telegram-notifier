@@ -4,9 +4,12 @@
     "type": "library",
     "require": {
         "php": "^8.1",
-        "illuminate/support": "^10.0",
-        "illuminate/http": "^10.0",
+        "illuminate/support": "^10.0|^11.0",
+        "illuminate/http": "^10.0|^11.0",
         "guzzlehttp/guzzle": "^7.10"
+    },
+    "require-dev": {
+        "orchestra/testbench": "^8.37"
     },
     "autoload": {
         "psr-4": {
@@ -27,15 +30,6 @@
         {
             "name": "Gabriel Ravelo",
             "email": "gravelo@ks2.tech"
-        }
-    ],
-    "require-dev": {
-        "orchestra/testbench": "^8.37"
-    },
-    "repositories": [
-        {
-            "type": "vcs",
-            "url": "https://github.com/gabrielravelo/telegram-notifier"
         }
     ]
 }

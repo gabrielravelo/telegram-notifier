@@ -31,5 +31,11 @@
     ],
     "require-dev": {
         "orchestra/testbench": "^8.37"
-    }
+    },
+    "repositories": [
+        {
+            "type": "vcs",
+            "url": "https://github.com/gabrielravelo/telegram-notifier"
+        }
+    ]
 }
